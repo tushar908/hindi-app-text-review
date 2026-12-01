@@ -1,0 +1,31 @@
+﻿ID,English source,Draft Hindi,Reviewed Hindi,Reviewer note,UI category
+APP-001,Welcome back!,वापस स्वागत है!,वापस आपका स्वागत है!,"Warm, natural greeting for a returning user.",Greeting
+APP-002,Create an account,खाता बनाएं,खाता बनाएँ,Clear and concise call-to-action; use one spelling convention consistently.,Account
+APP-003,Please enter your mobile number.,कृपया अपना मोबाइल नंबर दर्ज करें।,कृपया अपना मोबाइल नंबर दर्ज करें।,Polite and familiar instruction.,Form
+APP-004,Your password must contain at least 8 characters.,आपके पासवर्ड में कम से कम 8 अक्षर होने चाहिए।,आपके पासवर्ड में कम से कम 8 वर्ण होने चाहिए।,'वर्ण' is more precise for a character count; confirm whether numbers and symbols are included.,Security
+APP-005,Forgot password?,पासवर्ड भूल गए?,पासवर्ड भूल गए?,"Short, familiar UI wording.",Security
+APP-006,Your changes have been saved.,आपके बदलाव सेव हो गए हैं।,आपके बदलाव सहेज लिए गए हैं।,Uses a Hindi equivalent; 'सेव' may be retained if the product glossary prefers it.,Notification
+APP-007,Something went wrong. Please try again.,कुछ गलत हो गया। कृपया फिर से कोशिश करें।,कुछ गड़बड़ हो गई। कृपया दोबारा कोशिश करें।,"Natural, friendly error message; select wording consistent with the app's tone.",Error
+APP-008,Your order has been confirmed.,आपका ऑर्डर कन्फर्म हो गया है।,आपके ऑर्डर की पुष्टि हो गई है।,More polished Hindi while preserving the confirmation meaning.,Shopping
+APP-009,Track your order,अपना ऑर्डर ट्रैक करें,अपने ऑर्डर की स्थिति देखें,More user-friendly if the destination shows order status; use 'मागोवा' equivalent only if tracking detail is shown.,Shopping
+APP-010,Payment successful,पेमेंट सफल हुआ,भुगतान सफल रहा।,Natural status message; 'पेमेंट' may be more familiar for some audiences.,Payment
+APP-011,Payment failed. No money was deducted.,पेमेंट फेल हो गया। पैसे नहीं कटे।,भुगतान नहीं हो सका। आपके खाते से पैसे नहीं कटे हैं।,Clearer and more complete; verify the no-deduction claim against actual payment status.,Payment
+APP-012,Allow access to your location,अपनी लोकेशन का एक्सेस दें,अपने स्थान का उपयोग करने की अनुमति दें,Clearer Hindi permission wording.,Permission
+APP-013,Turn on notifications to get updates.,अपडेट पाने के लिए नोटिफिकेशन ऑन करें।,नई जानकारी पाने के लिए सूचनाएँ चालू करें।,Uses Hindi wording; keep 'नोटिफिकेशन' if it is the established product term.,Permission
+APP-014,No internet connection. Check your network.,इंटरनेट कनेक्शन नहीं है। अपना नेटवर्क चेक करें।,इंटरनेट से कनेक्शन नहीं हो पा रहा है। अपना नेटवर्क जाँचें।,More natural and actionable; verify the exact technical state before using.,Error
+APP-015,Choose a date,तारीख चुनें,तारीख चुनें,Short and standard form label.,Form
+APP-016,Please select at least one item.,कृपया कम से कम एक आइटम चुनें।,कृपया कम से कम एक विकल्प चुनें।,'विकल्प' is suitable for a list choice; use 'आइटम' for products or objects.,Form
+APP-017,Your profile is incomplete.,आपकी प्रोफाइल अधूरी है।,आपकी प्रोफ़ाइल की जानकारी अधूरी है।,Clarifies that profile information is incomplete.,Profile
+APP-018,Update available. Install now?,अपडेट उपलब्ध है। अभी इंस्टॉल करें?,नया अपडेट उपलब्ध है। क्या आप इसे अभी इंस्टॉल करना चाहते हैं?,"Complete, natural question; retain the shorter version if UI space is limited.",System
+APP-019,This field is required.,यह फील्ड जरूरी है।,यह जानकारी भरना आवश्यक है।,More user-friendly than a literal translation of 'field'.,Form
+APP-020,Your session has expired. Please log in again.,आपका सेशन खत्म हो गया है। फिर से लॉगिन करें।,आपका सत्र समाप्त हो गया है। कृपया दोबारा लॉग इन करें।,Clear and polite session-expiry message.,Security
+APP-021,Save changes,बदलाव सेव करें,बदलाव सहेजें,Concise Hindi button label.,Button
+APP-022,Cancel,कैंसल,रद्द करें,Standard Hindi button label; 'कैंसल' may be used if that matches the app's terminology.,Button
+APP-023,Delete this file permanently?,इस फाइल को हमेशा के लिए डिलीट करें?,क्या आप इस फ़ाइल को स्थायी रूप से हटाना चाहते हैं?,Makes the irreversible action explicit and clear.,Confirmation
+APP-024,You can change this later in Settings.,आप इसे बाद में सेटिंग्स में बदल सकते हैं।,आप इसे बाद में सेटिंग में बदल सकते हैं।,Natural and concise; follow the product's chosen spelling for Settings.,Help
+APP-025,We respect your privacy.,हम आपकी प्राइवेसी का सम्मान करते हैं।,हम आपकी गोपनीयता का सम्मान करते हैं।,Uses a standard Hindi equivalent for privacy.,Privacy
+APP-026,Search by name or phone number,नाम या फोन नंबर से सर्च करें,नाम या फ़ोन नंबर से खोजें,Clear and concise; retain 'सर्च' if preferred by the target audience.,Search
+APP-027,Upload a profile picture,प्रोफाइल फोटो अपलोड करें,प्रोफ़ाइल फ़ोटो अपलोड करें,Standard spelling with nukta; common app terminology retained.,Profile
+APP-028,Your request is being processed.,आपकी रिक्वेस्ट प्रोसेस हो रही है।,आपके अनुरोध पर काम किया जा रहा है।,More natural Hindi; use a shorter version if space is limited.,Notification
+APP-029,Try again later,बाद में फिर कोशिश करें,कृपया कुछ देर बाद दोबारा कोशिश करें।,Gives the user a clearer indication to wait.,Error
+APP-030,Thank you for your feedback!,आपके फीडबैक के लिए धन्यवाद!,आपकी प्रतिक्रिया के लिए धन्यवाद!,Natural Hindi equivalent; 'फीडबैक' is also common in app interfaces.,Feedback
